@@ -1,7 +1,7 @@
 === Content Parts  ===
 Contributors: husobj
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=ZU69EJN4XBP3A
-Tags: content, layout, the_content, templates, theme, editor
+Tags: content, layout, the_content, templates, editor
 Requires at least: 3.9
 Tested up to: 7.1
 Stable tag: 1.8.1
