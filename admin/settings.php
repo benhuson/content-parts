@@ -18,12 +18,12 @@ class Content_Parts_Admin_Settings extends Content_Parts_Settings {
 	 */
 	public static function load() {
 
-		add_action( 'admin_init', array( get_class(), 'register_settings' ) );
-		add_action( 'admin_menu', array( get_class(), 'admin_page' ) );
-		add_action( 'whitelist_options', array( get_class(), 'whitelist_options' ) );
-		add_filter( 'plugin_action_links_' . Content_Parts_Plugin::basename(), array( get_class(), 'plugin_action_links' ) );
-		add_filter( 'plugin_row_meta', array( get_class(), 'plugin_row_meta' ), 10, 2 );
-		add_action( 'admin_notices', array( get_class(), 'admin_notices' ) );
+		add_action( 'admin_init', array( __CLASS__, 'register_settings' ) );
+		add_action( 'admin_menu', array( __CLASS__, 'admin_page' ) );
+		add_action( 'whitelist_options', array( __CLASS__, 'whitelist_options' ) );
+		add_filter( 'plugin_action_links_' . Content_Parts_Plugin::basename(), array( __CLASS__, 'plugin_action_links' ) );
+		add_filter( 'plugin_row_meta', array( __CLASS__, 'plugin_row_meta' ), 10, 2 );
+		add_action( 'admin_notices', array( __CLASS__, 'admin_notices' ) );
 
 	}
 
@@ -39,19 +39,19 @@ class Content_Parts_Admin_Settings extends Content_Parts_Settings {
 		add_settings_section(
 			'content_parts_section',
 			'',
-			array( get_class(), 'content_parts_settings_section' ),
+			array( __CLASS__, 'content_parts_settings_section' ),
 			'content_parts_page'
 		);
 
 		add_settings_field(
 			'content_parts_auto_format_post_types',
 			__( 'Auto-format HTML for:', 'content-parts' ),
-			array( get_class(), 'content_parts_auto_format_post_types_field' ),
+			array( __CLASS__, 'content_parts_auto_format_post_types_field' ),
 			'content_parts_page',
 			'content_parts_section'
 		);
 
-		register_setting( 'content-parts-group', 'content_parts_auto_format_post_types', array( get_class(), 'validate_post_types' ) );
+		register_setting( 'content-parts-group', 'content_parts_auto_format_post_types', array( __CLASS__, 'validate_post_types' ) );
 
 	}
 
@@ -239,7 +239,7 @@ class Content_Parts_Admin_Settings extends Content_Parts_Settings {
 	 */
 	public static function admin_page() {
 
-		add_theme_page( _x( 'Content Parts', 'Admin menu title', 'content-parts' ), _x( 'Content Parts', 'Admin page title', 'content-parts' ), 'manage_options', 'content_parts', array( get_class(), 'settings_page' ) );
+		add_theme_page( _x( 'Content Parts', 'Admin menu title', 'content-parts' ), _x( 'Content Parts', 'Admin page title', 'content-parts' ), 'manage_options', 'content_parts', array( __CLASS__, 'settings_page' ) );
 
 	}
 
