@@ -39,6 +39,7 @@ For full details how to implement this plugin visit the [Content Parts plugin pa
 = Content Parts 1.8.1 =
 
 * Fixed class error for PHP 8.
+* Content parts should default to empty array.
 
 = Content Parts 1.8 =
 

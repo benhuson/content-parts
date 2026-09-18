@@ -8,6 +8,7 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 
 ### Fixed
 - Fixed class error for PHP 8.
+- Content parts should default to empty array.
 
 ## [1.8] - 2019-01-15
 
