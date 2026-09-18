@@ -4,6 +4,11 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [1.8.1] - 2026-09-18
+
+### Fixed
+- Fixed class error for PHP 8.
+
 ## [1.8] - 2019-01-15
 
 ### Added
@@ -73,7 +78,8 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 ### Added
 - First release.
 
-[Unreleased]: https://github.com/benhuson/content-parts/compare/1.8...HEAD
+[Unreleased]: https://github.com/benhuson/content-parts/compare/1.8.1...HEAD
+[1.7]: https://github.com/benhuson/content-parts/compare/1.8...1.8.1
 [1.7]: https://github.com/benhuson/content-parts/compare/1.7...1.8
 [1.7]: https://github.com/benhuson/content-parts/compare/1.6...1.7
 [1.6]: https://github.com/benhuson/content-parts/compare/1.5...1.6
