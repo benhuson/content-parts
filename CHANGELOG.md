@@ -4,6 +4,11 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [1.8.2] - 2026-12-02
+
+### Fixed
+- Check post exists when getting content parts.
+
 ## [1.8.1] - 2026-09-18
 
 ### Fixed
@@ -79,7 +84,8 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 ### Added
 - First release.
 
-[Unreleased]: https://github.com/benhuson/content-parts/compare/1.8.1...HEAD
+[Unreleased]: https://github.com/benhuson/content-parts/compare/1.8.2...HEAD
+[1.7]: https://github.com/benhuson/content-parts/compare/1.8.1...1.8.2
 [1.7]: https://github.com/benhuson/content-parts/compare/1.8...1.8.1
 [1.7]: https://github.com/benhuson/content-parts/compare/1.7...1.8
 [1.7]: https://github.com/benhuson/content-parts/compare/1.6...1.7

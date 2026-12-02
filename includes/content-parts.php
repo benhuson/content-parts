@@ -398,6 +398,11 @@ class Content_Parts {
 
 		if ( absint( $args['post_id'] ) > 0 ) {
 			$post = get_post( $args['post_id'] );
+
+			if ( ! $post ) {
+				return array();
+			}
+
 			return $this->split_content_parts( $post->post_content );
 		}
 

@@ -28,10 +28,7 @@ Upgrade Notice
 --------------
 
 ### 1.8
-Fixed class error for PHP 8.
-
-### 1.8
-Added wrapper divs around automatically output content parts.
+Added wrapper divs around automatically output content parts. Fixed class error for PHP 8.
 
 ### 1.7
 Remove automatic output of `<div>` blocks - broke styling on some some sites. Instead provide settings page and `content_parts_auto_format_post_types` filter.

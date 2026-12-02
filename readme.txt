@@ -3,8 +3,8 @@ Contributors: husobj
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=ZU69EJN4XBP3A
 Tags: content, layout, the_content, templates, editor
 Requires at least: 3.9
-Tested up to: 7.1
-Stable tag: 1.8.1
+Tested up to: 7.1.5
+Stable tag: 1.8.2
 License: GPLv2 or later
 
 Divide your post content into parts that you can show in different areas of your theme templates.
@@ -35,6 +35,10 @@ For full details how to implement this plugin visit the [Content Parts plugin pa
 == Changelog ==
 
 = Unreleased =
+
+= Content Parts 1.8.2 =
+
+* Check post exists when getting content parts.
 
 = Content Parts 1.8.1 =
 
